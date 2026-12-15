@@ -4,100 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#070b09">
-<meta name="description" content="A cinematic countdown to Thursday, 17 December 2026 at 5:20 PM IST.">
+<meta name="description" content="A live countdown to 17 December 2026 at 5:20 PM IST.">
 <meta property="og:title" content="DOOMSDAY — THE COUNTDOWN">
 <meta property="og:description" content="One moment. Everything changes.">
 <title>DOOMSDAY — THE COUNTDOWN</title>
 <style>
-:root{color-scheme:dark;--ivory:#e8e3ce;--muted:#a6aa96;--green:#8ebc76;--line:#b8c7a64a}
+:root{color-scheme:dark;--ink:#080c0a;--panel:#101712;--silver:#d8ddcf;--green:#9cbd82;--muted:#9da896;--gold:#c6b98d}
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#060a08}
-body{min-height:100svh;color:var(--ivory);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-button{font:inherit}
-.stage{position:relative;isolation:isolate;min-height:100svh;min-height:100dvh;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:28px 18px max(25px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 24%,#c2b78b30 0%,#758b5b20 21%,transparent 48%),radial-gradient(ellipse at 50% 66%,#0c4b2c7a 0%,transparent 52%),linear-gradient(180deg,#101915 0%,#09110c 42%,#030605 100%)}
-.stage:before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(132deg,transparent 0 82px,#d5d3b20a 83px 85px),radial-gradient(ellipse at 50% 40%,transparent 0 31%,#02040399 73%,#020403 100%)}
-.stage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#02040300 35%,#02040320 54%,#020403d9 100%)}
-.window{position:absolute;z-index:-1;top:0;left:50%;transform:translateX(-50%);width:min(112vw,760px);height:min(70vh,820px);opacity:1;filter:drop-shadow(0 0 28px #b7c68a30);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
-.window img{display:block;width:100%;height:100%;object-fit:contain;object-position:top center}
-.content{width:min(680px,100%);margin:auto;text-align:center;padding-top:clamp(350px,53vh,520px);position:relative}
-.kicker{font-size:10px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:#d0cba9;text-shadow:0 2px 12px #000;margin:0 0 14px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(45px,12vw,104px);font-weight:500;line-height:.88;letter-spacing:.055em;margin:0;color:#dfe5d2;background:linear-gradient(180deg,#f0f0df 4%,#c4d0b2 40%,#78936e 72%,#e2dfc8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 2px #000) drop-shadow(0 0 18px #9cbf7938)}
-.subtitle{margin:15px 0 0;font-size:clamp(9px,2.2vw,12px);letter-spacing:.3em;font-weight:800;color:#b4c99e}
-.rule{display:flex;align-items:center;justify-content:center;gap:12px;width:min(310px,72%);margin:25px auto 20px;color:#d4d0a9}
-.rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#c5c89a99)}
-.rule:after{transform:scaleX(-1)}
-.rule span{font-size:13px;text-shadow:0 0 16px #e0dca4}
-.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.8vw,12px);width:min(620px,100%);margin:0 auto}
-.unit{min-width:0;position:relative;padding:clamp(13px,3vw,22px) 3px 14px;border:1px solid #c3d0a34a;background:linear-gradient(155deg,#1b281fdc,#080d0bf2 76%);box-shadow:inset 0 1px #ffffff12,0 12px 35px #0009;backdrop-filter:blur(8px)}
-.unit:before{content:"";position:absolute;top:0;left:15%;right:15%;height:1px;background:linear-gradient(90deg,transparent,#e4e5b7c9,transparent)}
-.value{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";font-size:clamp(29px,8vw,64px);font-weight:650;line-height:1;color:#f0efdf;letter-spacing:-.06em;text-shadow:0 0 22px #b9d39b25}
-.label{margin-top:10px;font-size:clamp(7px,1.8vw,10px);font-weight:850;letter-spacing:.19em;color:#aebba2}
-.date{margin:22px 0 0;color:#e1decc;font-size:clamp(10px,2.3vw,13px);letter-spacing:.15em;font-weight:750}
-.date small{display:block;margin-top:7px;color:#a5aa97;font-size:10px;letter-spacing:.22em}
-.message{min-height:18px;margin:14px 0 0;color:#b5ca9b;font-size:10px;letter-spacing:.15em;font-weight:750}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
-button{appearance:none;min-height:44px;padding:0 19px;border:1px solid #a9c58c;background:linear-gradient(180deg,#c5d4a5,#829f6c);color:#0a120b;font-size:9px;font-weight:900;letter-spacing:.17em;cursor:pointer;transition:transform .18s ease,filter .18s ease}
-button.secondary{background:#0a100dcc;color:#e2e5d6;border-color:#a8b99a77}
-button:active{transform:scale(.97)}
-button:focus-visible{outline:2px solid #f0e7b5;outline-offset:4px}
-.signature{margin:19px 0 0;color:#a5a895;font-size:9px;letter-spacing:.23em;text-transform:uppercase}
-@media(min-width:760px){.stage{align-items:center}.content{padding-top:clamp(360px,48vh,510px)}}
-@media(max-width:390px){.stage{padding-left:12px;padding-right:12px}.content{padding-top:clamp(340px,52vh,430px)}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.11em}.date{letter-spacing:.1em}.window{width:112vw;height:66vh}}
-@media(max-height:720px){.stage{align-items:flex-end}.content{padding-top:220px}.window{height:70vh}.rule{margin:17px auto}.date{margin-top:17px}.signature{margin-top:14px}}
-@media(prefers-reduced-motion:no-preference){.window{animation:glassGlow 9s ease-in-out infinite alternate}@keyframes glassGlow{from{filter:drop-shadow(0 0 14px #8fa66c15)}to{filter:drop-shadow(0 0 34px #a7c77b55)}}}
+html{background:var(--ink);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#253328 0%,#0a100c 48%,#050806 100%);color:var(--silver);font-family:Arial,Helvetica,sans-serif}
+main{width:100%;max-width:760px;margin:0 auto;padding:0 0 max(28px,env(safe-area-inset-bottom))}
+.poster-wrap{width:100%;background:#050706;line-height:0;text-align:center}
+.poster{display:block;width:100%;height:auto;max-height:78svh;object-fit:contain;object-position:center top;margin:0 auto}
+.countdown{padding:clamp(24px,6vw,42px) clamp(14px,4vw,28px) 24px;text-align:center;background:linear-gradient(180deg,#111a13 0%,#080d0a 100%);border-top:1px solid #b8c69a55;box-shadow:0 -12px 38px #0008}
+.eyebrow{margin:0 0 8px;color:#b9c69f;font-size:10px;font-weight:800;letter-spacing:.32em;text-transform:uppercase}
+.heading{margin:0;color:#e2e4d6;font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;font-size:clamp(27px,7vw,42px);font-style:italic;font-weight:900;letter-spacing:.045em;line-height:1;text-transform:uppercase;text-shadow:0 2px 0 #586b50,0 4px 14px #000;transform:scaleX(.9)}
+.subheading{margin:10px 0 0;color:#a8b49b;font-size:10px;font-weight:700;letter-spacing:.2em}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;width:min(300px,75%);margin:22px auto 19px;color:var(--gold)}
+.ornament:before,.ornament:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#b6bd8a99)}
+.ornament:after{transform:scaleX(-1)}
+.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,2vw,12px);width:100%;max-width:620px;margin:0 auto}
+.unit{min-width:0;padding:clamp(10px,3vw,17px) 3px 12px;border:1px solid #a9bd8a55;background:linear-gradient(155deg,#1a271e,#0b100c 78%);box-shadow:inset 0 1px #ffffff12,0 8px 24px #0007;position:relative;overflow:hidden}
+.unit:before{content:"";position:absolute;top:0;left:18%;right:18%;height:1px;background:linear-gradient(90deg,transparent,#d7dfb8,transparent)}
+.value{display:flex;justify-content:center;gap:clamp(1px,.5vw,4px);min-height:1em;color:#eef0e4;font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;font-size:clamp(29px,9.3vw,62px);font-weight:900;letter-spacing:.015em;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 2px 0 #617357,0 4px 12px #000}
+.digit{display:inline-block;min-width:.56em;padding:0 .015em;transform-origin:50% 50%;backface-visibility:hidden}
+.digit.flip{animation:digitFlip .38s cubic-bezier(.2,.7,.25,1)}
+@keyframes digitFlip{0%{transform:rotateX(0);filter:brightness(1)}45%{transform:rotateX(-88deg);filter:brightness(.65)}55%{transform:rotateX(88deg);filter:brightness(.7)}100%{transform:rotateX(0);filter:brightness(1)}}
+.label{margin-top:9px;color:#aebaa4;font-size:clamp(7px,1.9vw,10px);font-weight:800;letter-spacing:.17em}
+.date{margin:21px 0 0;color:#e0e2d4;font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;font-size:clamp(16px,4vw,22px);font-style:italic;letter-spacing:.06em;text-transform:uppercase}
+.date small{display:block;margin-top:7px;color:#aab39f;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-style:normal;font-weight:700;letter-spacing:.2em}
+.message{margin:15px 0 0;color:#b5c79d;font-size:10px;font-weight:700;letter-spacing:.16em}
+.actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:17px}
+button{min-height:43px;padding:0 17px;border:1px solid #9dbb7c;background:linear-gradient(180deg,#c7d5a8,#829c6a);color:#0a100b;font-size:9px;font-weight:900;letter-spacing:.15em;cursor:pointer}
+button.secondary{background:#0c120e;color:#dfe4d5;border-color:#9da98a88}
+button:focus-visible{outline:2px solid #eee5bd;outline-offset:3px}
+.signature{margin:17px 0 0;color:#899484;font-size:9px;letter-spacing:.22em}
+@media(min-width:760px){main{padding-top:22px}.poster-wrap{background:transparent}.poster{width:auto;max-width:min(100%,570px);max-height:76vh;box-shadow:0 12px 44px #0009}.countdown{margin:0 22px 22px;border:1px solid #9eaf7a44;border-top:1px solid #b8c69a66}}
+@media(max-width:380px){.countdown{padding-left:10px;padding-right:10px}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.11em}.value{font-size:clamp(27px,8.8vw,36px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.digit.flip{animation:none}}
 </style>
 </head>
 <body>
-<main class="stage">
-<div class="window" aria-hidden="true"><img src="doomsday-poster.jpg" alt=""></div>
-<section class="content" aria-label="Doomsday countdown">
-<p class="kicker">A MOMENT IN THE MAKING</p>
-<h1>DOOMSDAY</h1>
-<p class="subtitle">THE WAIT IS ALMOST OVER</p>
-<div class="rule"><span>✦</span></div>
-<div class="timer" role="timer" aria-label="Time remaining">
-<div class="unit"><div class="value" id="days">000</div><div class="label">DAYS</div></div>
-<div class="unit"><div class="value" id="hours">00</div><div class="label">HOURS</div></div>
-<div class="unit"><div class="value" id="minutes">00</div><div class="label">MINUTES</div></div>
-<div class="unit"><div class="value" id="seconds">00</div><div class="label">SECONDS</div></div>
-</div>
-<p class="date">THURSDAY · 17 DECEMBER 2026<small>5:20 PM · INDIA STANDARD TIME</small></p>
-<p class="message" id="message" aria-live="polite">UNTIL THEN, EVERY SECOND COUNTS.</p>
-<div class="actions"><button id="share" type="button">SHARE COUNTDOWN</button><button class="secondary" id="copy" type="button">COPY LINK</button></div>
-<p class="signature">ONE MOMENT. EVERYTHING CHANGES.</p>
-</section>
+<main>
+  <div class="poster-wrap">
+    <img class="poster" src="doomsday-poster.jpg" alt="Doomsday poster artwork">
+  </div>
+  <section class="countdown" aria-label="Live countdown">
+    <p class="eyebrow">THE COUNTDOWN BEGINS</p>
+    <h1 class="heading">TIME IS RUNNING OUT</h1>
+    <p class="subheading">EVERY SECOND TAKES US CLOSER</p>
+    <div class="ornament" aria-hidden="true">✦</div>
+    <div class="timer" role="timer" aria-label="Time remaining">
+      <div class="unit"><div class="value" id="days" aria-label="days">02</div><div class="label">DAYS</div></div>
+      <div class="unit"><div class="value" id="hours" aria-label="hours">00</div><div class="label">HOURS</div></div>
+      <div class="unit"><div class="value" id="minutes" aria-label="minutes">00</div><div class="label">MINUTES</div></div>
+      <div class="unit"><div class="value" id="seconds" aria-label="seconds">00</div><div class="label">SECONDS</div></div>
+    </div>
+    <p class="date">THURSDAY · 17 DECEMBER 2026<small>5:20 PM · INDIA STANDARD TIME</small></p>
+    <p class="message" id="message" aria-live="polite">UNTIL THEN, EVERY SECOND COUNTS.</p>
+    <div class="actions"><button id="share" type="button">SHARE COUNTDOWN</button><button class="secondary" id="copy" type="button">COPY LINK</button></div>
+    <p class="signature">ONE MOMENT. EVERYTHING CHANGES.</p>
+  </section>
 </main>
 <script>
 "use strict";
 const target = new Date("2026-12-17T17:20:00+05:30").getTime();
-const byId = id => document.getElementById(id);
-const pad = (n, width=2) => String(n).padStart(width,"0");
-let timerId;
+const ids=["days","hours","minutes","seconds"];
+const pad=n=>String(n).padStart(2,"0");
+function setDigits(id,next){
+ const el=document.getElementById(id), old=el.textContent, chars=next.split("");
+ el.setAttribute("aria-label",next);
+ if(old===next)return;
+ el.replaceChildren(...chars.map((ch,i)=>{
+  const span=document.createElement("span");
+  span.className="digit"+(old[i]!==ch?" flip":"");
+  span.textContent=ch;
+  return span;
+ }));
+}
 function updateCountdown(){
- const remaining = target - Date.now();
- if(remaining <= 0){
-  byId("days").textContent="000";byId("hours").textContent="00";byId("minutes").textContent="00";byId("seconds").textContent="00";
-  byId("message").textContent="THE MOMENT IS HERE.";
-  if(timerId) clearInterval(timerId);
-  return;
- }
- const days=Math.floor(remaining/86400000);
- const hours=Math.floor((remaining%86400000)/3600000);
- const minutes=Math.floor((remaining%3600000)/60000);
- const seconds=Math.floor((remaining%60000)/1000);
- byId("days").textContent=pad(days);
- byId("hours").textContent=pad(hours);
- byId("minutes").textContent=pad(minutes);
- byId("seconds").textContent=pad(seconds);
+ const ms=target-Date.now();
+ if(ms<=0){ids.forEach(id=>setDigits(id,"00"));document.getElementById("message").textContent="THE MOMENT IS HERE.";clearInterval(loop);return;}
+ const values=[Math.floor(ms/86400000),Math.floor(ms%86400000/3600000),Math.floor(ms%3600000/60000),Math.floor(ms%60000/1000)];
+ values.forEach((v,i)=>setDigits(ids[i],pad(v)));
 }
-updateCountdown();timerId=setInterval(updateCountdown,1000);
+updateCountdown();
+const loop=setInterval(updateCountdown,1000);
 async function copyPageLink(){
- try{await navigator.clipboard.writeText(location.href);byId("message").textContent="LINK COPIED. PASS THE COUNTDOWN ON.";}
- catch{byId("message").textContent="USE YOUR BROWSER MENU TO COPY THIS PAGE LINK.";}
+ try{await navigator.clipboard.writeText(location.href);document.getElementById("message").textContent="LINK COPIED. PASS THE COUNTDOWN ON.";}
+ catch{document.getElementById("message").textContent="USE YOUR BROWSER MENU TO COPY THIS PAGE LINK.";}
 }
-byId("copy").addEventListener("click",copyPageLink);
-byId("share").addEventListener("click",async()=>{
- if(navigator.share){try{await navigator.share({title:"DOOMSDAY — THE COUNTDOWN",text:"One moment. Everything changes.",url:location.href});}catch(error){if(error.name!=="AbortError")copyPageLink();}}
+document.getElementById("copy").addEventListener("click",copyPageLink);
+document.getElementById("share").addEventListener("click",async()=>{
+ if(navigator.share){try{await navigator.share({title:"DOOMSDAY — THE COUNTDOWN",text:"Every second takes us closer.",url:location.href});}catch(e){if(e.name!=="AbortError")copyPageLink();}}
  else copyPageLink();
 });
 </script>
