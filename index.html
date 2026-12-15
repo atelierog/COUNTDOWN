@@ -49,7 +49,7 @@ button:focus-visible{outline:2px solid #f0e7b5;outline-offset:4px}
 </head>
 <body>
 <main class="stage">
-<div class="window" aria-hidden="true"><img src="assets/doomsday-poster.jpg" alt=""></div>
+<div class="window" aria-hidden="true"><img src="doomsday-poster.jpg" alt=""></div>
 <section class="content" aria-label="Doomsday countdown">
 <p class="kicker">A MOMENT IN THE MAKING</p>
 <h1>DOOMSDAY</h1>
@@ -85,7 +85,7 @@ function updateCountdown(){
  const hours=Math.floor((remaining%86400000)/3600000);
  const minutes=Math.floor((remaining%3600000)/60000);
  const seconds=Math.floor((remaining%60000)/1000);
- byId("days").textContent=pad(days,3);
+ byId("days").textContent=pad(days);
  byId("hours").textContent=pad(hours);
  byId("minutes").textContent=pad(minutes);
  byId("seconds").textContent=pad(seconds);
