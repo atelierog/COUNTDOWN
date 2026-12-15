@@ -3,103 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#050907">
-<meta name="description" content="A personal countdown to Thursday, 17 December 2026 at 5:20 PM India Standard Time.">
+<meta name="theme-color" content="#070b09">
+<meta name="description" content="A cinematic countdown to Thursday, 17 December 2026 at 5:20 PM IST.">
 <meta property="og:title" content="DOOMSDAY — THE COUNTDOWN">
-<meta property="og:description" content="One moment. Everything changes. 17 December 2026 · 5:20 PM IST.">
+<meta property="og:description" content="One moment. Everything changes.">
 <title>DOOMSDAY — THE COUNTDOWN</title>
 <style>
-:root{color-scheme:dark;--green:#9bc78b;--pale:#e8e5d2;--muted:#b5b5a7;--line:#d6d1b34a}
+:root{color-scheme:dark;--ivory:#e8e3ce;--muted:#a6aa96;--green:#8ebc76;--line:#b8c7a64a}
 *{box-sizing:border-box}
-html{min-height:100%;background:#050907}
-body{margin:0;min-height:100svh;min-height:100dvh;overflow-x:hidden;background:#050907;color:var(--pale);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-.scene{position:relative;isolation:isolate;min-height:100svh;min-height:100dvh;display:flex;align-items:flex-end;justify-content:center;padding:clamp(18px,3.5vw,42px) 16px max(22px,env(safe-area-inset-bottom));background:
-radial-gradient(ellipse at 50% 29%,#b5a77b35 0%,#8b96602a 17%,transparent 43%),
-radial-gradient(ellipse at 50% 65%,#0d4b2c88 0%,transparent 48%),
-linear-gradient(180deg,#101916 0%,#08100c 43%,#030605 100%)}
-.scene:before{content:"";position:absolute;z-index:-2;inset:0;opacity:.88;background:
-linear-gradient(90deg,transparent 5%,#b8c5a00b 5.2%,transparent 5.5%,transparent 94.5%,#b8c5a00b 94.8%,transparent 95%),
-repeating-linear-gradient(135deg,transparent 0 72px,#b9c3a00b 73px 75px),
-radial-gradient(ellipse at 50% 36%,transparent 0 31%,#050806aa 66%,#020403 100%)}
-.arch{position:absolute;z-index:-1;top:clamp(-70px,-5vh,0px);left:50%;transform:translateX(-50%);width:min(105vw,760px);height:min(82vh,900px);opacity:.66;pointer-events:none;filter:drop-shadow(0 0 24px #8fa66c22)}
-.arch svg{width:100%;height:100%;overflow:visible}
-.content{width:min(760px,100%);margin:auto;text-align:center;padding-top:clamp(245px,37vh,430px);position:relative}
-.eyebrow{font-size:10px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:#c7c9a7;text-shadow:0 1px 10px #000;margin-bottom:13px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(43px,11vw,96px);font-weight:500;line-height:.88;letter-spacing:.075em;margin:0;color:#e5e4d5;text-shadow:0 2px 0 #5c6956,0 5px 24px #000,0 0 35px #b6c58a44}
-.subtitle{margin:13px 0 0;font-size:clamp(9px,2.1vw,12px);letter-spacing:.25em;font-weight:700;color:#a8c49a}
-.ornament{display:flex;align-items:center;justify-content:center;gap:13px;width:min(330px,72%);margin:22px auto 18px;color:#b4c29a}
-.ornament:before,.ornament:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#aebf8d99)}
-.ornament:after{transform:scaleX(-1)}
-.ornament span{font-size:13px;text-shadow:0 0 15px #d2df9b}
-.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.7vw,12px);width:min(650px,100%);margin:0 auto}
-.unit{min-width:0;padding:clamp(12px,2.7vw,20px) 4px 13px;border:1px solid #b7c79b45;background:linear-gradient(150deg,#19251dd9,#080e0beF);box-shadow:inset 0 1px #ffffff0d,0 10px 35px #0008;position:relative;overflow:hidden}
-.unit:before{content:"";position:absolute;top:0;left:12%;right:12%;height:1px;background:linear-gradient(90deg,transparent,#d5d9a6aa,transparent)}
-.number{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";font-size:clamp(28px,7.6vw,60px);font-weight:650;line-height:1;color:#f0efdf;letter-spacing:-.055em;text-shadow:0 0 22px #b9d39b22}
-.label{margin-top:9px;font-size:clamp(8px,1.7vw,10px);font-weight:800;letter-spacing:.2em;color:#a8b79c}
-.target{margin:20px 0 0;color:#d8d8c7;font-size:clamp(10px,2.2vw,13px);letter-spacing:.16em;font-weight:650}
-.target small{display:block;margin-top:7px;color:#899486;font-size:10px;letter-spacing:.22em}
-.status{min-height:20px;margin-top:13px;color:#a8c58f;font-size:11px;letter-spacing:.12em}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}
-button{appearance:none;border:1px solid #a9c38e;background:linear-gradient(180deg,#b4ca9a,#7d9d6b);color:#09110b;padding:12px 19px;min-height:43px;font-size:10px;font-weight:900;letter-spacing:.17em;cursor:pointer}
-button.secondary{background:#0a100dba;color:#dce4d0;border-color:#8a9c7b77}
-button:focus-visible{outline:2px solid #f1e8b5;outline-offset:4px}
-.signature{margin-top:20px;color:#92998b;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
-@media(min-width:700px){.scene{align-items:center}.content{padding-top:clamp(280px,44vh,440px)}}
-@media(max-width:390px){.scene{padding-left:12px;padding-right:12px}.content{padding-top:clamp(250px,40vh,370px)}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.12em}.target{letter-spacing:.1em}}
-@media(max-height:720px){.scene{align-items:flex-end}.content{padding-top:220px}.arch{height:78vh}.ornament{margin:17px auto}.target{margin-top:17px}.signature{margin-top:16px}}
-@media(prefers-reduced-motion:no-preference){.arch{animation:glow 8s ease-in-out infinite alternate}@keyframes glow{from{filter:drop-shadow(0 0 14px #8fa66c15)}to{filter:drop-shadow(0 0 34px #a7c77b44)}}}
+html,body{margin:0;min-height:100%;background:#060a08}
+body{min-height:100svh;color:var(--ivory);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit}
+.stage{position:relative;isolation:isolate;min-height:100svh;min-height:100dvh;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:28px 18px max(25px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 24%,#c2b78b30 0%,#758b5b20 21%,transparent 48%),radial-gradient(ellipse at 50% 66%,#0c4b2c7a 0%,transparent 52%),linear-gradient(180deg,#101915 0%,#09110c 42%,#030605 100%)}
+.stage:before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(132deg,transparent 0 82px,#d5d3b20a 83px 85px),radial-gradient(ellipse at 50% 40%,transparent 0 31%,#02040399 73%,#020403 100%)}
+.stage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#02040300 35%,#02040320 54%,#020403d9 100%)}
+.window{position:absolute;z-index:-1;top:-5vh;left:50%;transform:translateX(-50%);width:min(112vw,760px);height:min(82vh,900px);opacity:.82;filter:drop-shadow(0 0 26px #b7c68a22)}
+.window svg{width:100%;height:100%}
+.content{width:min(680px,100%);margin:auto;text-align:center;padding-top:clamp(260px,39vh,480px);position:relative}
+.kicker{font-size:10px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:#d0cba9;text-shadow:0 2px 12px #000;margin:0 0 14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(45px,12vw,104px);font-weight:500;line-height:.88;letter-spacing:.055em;margin:0;color:#dfe5d2;background:linear-gradient(180deg,#f0f0df 4%,#c4d0b2 40%,#78936e 72%,#e2dfc8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 2px #000) drop-shadow(0 0 18px #9cbf7938)}
+.subtitle{margin:15px 0 0;font-size:clamp(9px,2.2vw,12px);letter-spacing:.3em;font-weight:800;color:#b4c99e}
+.rule{display:flex;align-items:center;justify-content:center;gap:12px;width:min(310px,72%);margin:25px auto 20px;color:#d4d0a9}
+.rule:before,.rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#c5c89a99)}
+.rule:after{transform:scaleX(-1)}
+.rule span{font-size:13px;text-shadow:0 0 16px #e0dca4}
+.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.8vw,12px);width:min(620px,100%);margin:0 auto}
+.unit{min-width:0;position:relative;padding:clamp(13px,3vw,22px) 3px 14px;border:1px solid #c3d0a34a;background:linear-gradient(155deg,#1b281fdc,#080d0bf2 76%);box-shadow:inset 0 1px #ffffff12,0 12px 35px #0009;backdrop-filter:blur(8px)}
+.unit:before{content:"";position:absolute;top:0;left:15%;right:15%;height:1px;background:linear-gradient(90deg,transparent,#e4e5b7c9,transparent)}
+.value{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";font-size:clamp(29px,8vw,64px);font-weight:650;line-height:1;color:#f0efdf;letter-spacing:-.06em;text-shadow:0 0 22px #b9d39b25}
+.label{margin-top:10px;font-size:clamp(7px,1.8vw,10px);font-weight:850;letter-spacing:.19em;color:#aebba2}
+.date{margin:22px 0 0;color:#e1decc;font-size:clamp(10px,2.3vw,13px);letter-spacing:.15em;font-weight:750}
+.date small{display:block;margin-top:7px;color:#a5aa97;font-size:10px;letter-spacing:.22em}
+.message{min-height:18px;margin:14px 0 0;color:#b5ca9b;font-size:10px;letter-spacing:.15em;font-weight:750}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+button{appearance:none;min-height:44px;padding:0 19px;border:1px solid #a9c58c;background:linear-gradient(180deg,#c5d4a5,#829f6c);color:#0a120b;font-size:9px;font-weight:900;letter-spacing:.17em;cursor:pointer;transition:transform .18s ease,filter .18s ease}
+button.secondary{background:#0a100dcc;color:#e2e5d6;border-color:#a8b99a77}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:2px solid #f0e7b5;outline-offset:4px}
+.signature{margin:19px 0 0;color:#a5a895;font-size:9px;letter-spacing:.23em;text-transform:uppercase}
+@media(min-width:760px){.stage{align-items:center}.content{padding-top:clamp(280px,43vh,470px)}}
+@media(max-width:390px){.stage{padding-left:12px;padding-right:12px}.content{padding-top:clamp(245px,38vh,380px)}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.11em}.date{letter-spacing:.1em}.window{width:118vw}}
+@media(max-height:720px){.stage{align-items:flex-end}.content{padding-top:220px}.window{height:78vh}.rule{margin:17px auto}.date{margin-top:17px}.signature{margin-top:14px}}
+@media(prefers-reduced-motion:no-preference){.window{animation:glassGlow 9s ease-in-out infinite alternate}@keyframes glassGlow{from{filter:drop-shadow(0 0 14px #8fa66c15)}to{filter:drop-shadow(0 0 34px #a7c77b55)}}}
 </style>
 </head>
 <body>
-<main class="scene">
-<div class="arch" aria-hidden="true">
+<main class="stage">
+<div class="window" aria-hidden="true">
 <svg viewBox="0 0 700 900" fill="none" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<radialGradient id="glass" cx="50%" cy="38%" r="65%"><stop stop-color="#e3d6a6" stop-opacity=".55"/><stop offset=".42" stop-color="#6c875b" stop-opacity=".18"/><stop offset="1" stop-color="#101914" stop-opacity="0"/></radialGradient>
-<linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c6c5a4" stop-opacity=".5"/><stop offset=".5" stop-color="#7e9074" stop-opacity=".18"/><stop offset="1" stop-color="#1b2b21" stop-opacity=".4"/></linearGradient>
+<radialGradient id="light" cx="50%" cy="35%" r="68%"><stop stop-color="#e8d9a8" stop-opacity=".68"/><stop offset=".48" stop-color="#738d60" stop-opacity=".2"/><stop offset="1" stop-color="#101914" stop-opacity="0"/></radialGradient>
+<linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2d0ac" stop-opacity=".58"/><stop offset=".5" stop-color="#8d9b7a" stop-opacity=".2"/><stop offset="1" stop-color="#18251d" stop-opacity=".6"/></linearGradient>
 </defs>
-<path d="M48 875V340C48 145 177 35 350 35S652 145 652 340V875H48Z" fill="url(#glass)" stroke="url(#stone)" stroke-width="12"/>
-<path d="M83 875V350C83 178 194 72 350 72S617 178 617 350V875" stroke="#b7c49b" stroke-opacity=".23" stroke-width="5"/>
-<path d="M120 875V355C120 211 216 112 350 112S580 211 580 355V875" stroke="#c2c4a2" stroke-opacity=".18" stroke-width="3"/>
-<path d="M350 72V875M83 350H617M120 535H580M48 690H652" stroke="#c3c4a1" stroke-opacity=".18" stroke-width="3"/>
-<path d="M120 355L350 112L580 355L350 535L120 355ZM83 535L350 350L617 535M120 690L350 535L580 690" stroke="#c3c4a1" stroke-opacity=".16" stroke-width="2"/>
-<path d="M160 230Q350 5 540 230M105 430Q350 620 595 430M105 620Q350 790 595 620" stroke="#d7d0ad" stroke-opacity=".16" stroke-width="3"/>
-<path d="M350 160C280 220 260 280 350 330C440 280 420 220 350 160Z" fill="#d9d0a3" fill-opacity=".12" stroke="#d9d0a3" stroke-opacity=".18" stroke-width="2"/>
+<path d="M38 890V340C38 145 172 28 350 28S662 145 662 340V890H38Z" fill="url(#light)" stroke="url(#frame)" stroke-width="14"/>
+<path d="M76 890V350C76 177 190 67 350 67S624 177 624 350V890" stroke="#c5c8a3" stroke-opacity=".32" stroke-width="5"/>
+<path d="M112 890V357C112 210 214 105 350 105S588 210 588 357V890" stroke="#c5c8a3" stroke-opacity=".22" stroke-width="3"/>
+<path d="M350 67V890M76 350H624M112 535H588M38 710H662" stroke="#d2d0ad" stroke-opacity=".23" stroke-width="3"/>
+<path d="M112 357L350 105L588 357L350 535L112 357ZM76 535L350 350L624 535M112 710L350 535L588 710" stroke="#d2d0ad" stroke-opacity=".2" stroke-width="2"/>
+<path d="M155 230Q350 -3 545 230M102 430Q350 625 598 430M102 620Q350 800 598 620" stroke="#ded7b3" stroke-opacity=".19" stroke-width="3"/>
+<path d="M350 150C276 214 255 280 350 335C445 280 424 214 350 150Z" fill="#e5d9a7" fill-opacity=".15" stroke="#e5d9a7" stroke-opacity=".24" stroke-width="2"/>
+<path d="M190 265Q250 205 310 265Q250 325 190 265ZM390 265Q450 205 510 265Q450 325 390 265ZM160 590Q225 530 290 590Q225 650 160 590ZM410 590Q475 530 540 590Q475 650 410 590" stroke="#e2d8b4" stroke-opacity=".18" stroke-width="2"/>
 </svg>
 </div>
 <section class="content" aria-label="Doomsday countdown">
-<div class="eyebrow">A MOMENT IN THE MAKING</div>
+<p class="kicker">A MOMENT IN THE MAKING</p>
 <h1>DOOMSDAY</h1>
-<div class="subtitle">THE WAIT IS ALMOST OVER</div>
-<div class="ornament"><span>✦</span></div>
+<p class="subtitle">THE WAIT IS ALMOST OVER</p>
+<div class="rule"><span>✦</span></div>
 <div class="timer" role="timer" aria-label="Time remaining">
-<div class="unit"><div class="number" id="days">000</div><div class="label">DAYS</div></div>
-<div class="unit"><div class="number" id="hours">00</div><div class="label">HOURS</div></div>
-<div class="unit"><div class="number" id="minutes">00</div><div class="label">MINUTES</div></div>
-<div class="unit"><div class="number" id="seconds">00</div><div class="label">SECONDS</div></div>
+<div class="unit"><div class="value" id="days">000</div><div class="label">DAYS</div></div>
+<div class="unit"><div class="value" id="hours">00</div><div class="label">HOURS</div></div>
+<div class="unit"><div class="value" id="minutes">00</div><div class="label">MINUTES</div></div>
+<div class="unit"><div class="value" id="seconds">00</div><div class="label">SECONDS</div></div>
 </div>
-<div class="target">THURSDAY · 17 DECEMBER 2026 <small>5:20 PM IST · INDIA</small></div>
-<div class="status" id="status" aria-live="polite">UNTIL THEN, EVERY SECOND COUNTS.</div>
+<p class="date">THURSDAY · 17 DECEMBER 2026<small>5:20 PM · INDIA STANDARD TIME</small></p>
+<p class="message" id="message" aria-live="polite">UNTIL THEN, EVERY SECOND COUNTS.</p>
 <div class="actions"><button id="share" type="button">SHARE COUNTDOWN</button><button class="secondary" id="copy" type="button">COPY LINK</button></div>
-<div class="signature">ONE MOMENT. EVERYTHING CHANGES.</div>
+<p class="signature">ONE MOMENT. EVERYTHING CHANGES.</p>
 </section>
 </main>
 <script>
+"use strict";
 const target = new Date("2026-12-17T17:20:00+05:30").getTime();
-const el = id => document.getElementById(id);
-const pad = (value, size=2) => String(value).padStart(size,"0");
-function tick(){
- let left = target - Date.now();
- if(left <= 0){["days","hours","minutes","seconds"].forEach(id=>el(id).textContent="00");el("status").textContent="THE MOMENT IS HERE.";return;}
- const days=Math.floor(left/86400000);left%=86400000;
- const hours=Math.floor(left/3600000);left%=3600000;
- const minutes=Math.floor(left/60000);const seconds=Math.floor(left/1000)%60;
- el("days").textContent=pad(days,3);el("hours").textContent=pad(hours);el("minutes").textContent=pad(minutes);el("seconds").textContent=pad(seconds);
+const byId = id => document.getElementById(id);
+const pad = (n, width=2) => String(n).padStart(width,"0");
+let timerId;
+function updateCountdown(){
+ const remaining = target - Date.now();
+ if(remaining <= 0){
+  byId("days").textContent="000";byId("hours").textContent="00";byId("minutes").textContent="00";byId("seconds").textContent="00";
+  byId("message").textContent="THE MOMENT IS HERE.";
+  if(timerId) clearInterval(timerId);
+  return;
+ }
+ const days=Math.floor(remaining/86400000);
+ const hours=Math.floor((remaining%86400000)/3600000);
+ const minutes=Math.floor((remaining%3600000)/60000);
+ const seconds=Math.floor((remaining%60000)/1000);
+ byId("days").textContent=pad(days,3);
+ byId("hours").textContent=pad(hours);
+ byId("minutes").textContent=pad(minutes);
+ byId("seconds").textContent=pad(seconds);
 }
-tick();setInterval(tick,1000);
-async function copyLink(){try{await navigator.clipboard.writeText(location.href);el("status").textContent="LINK COPIED. SHARE THE COUNTDOWN."; }catch{el("status").textContent="COPY THE PAGE ADDRESS FROM YOUR BROWSER.";}}
-el("copy").addEventListener("click",copyLink);
-el("share").addEventListener("click",async()=>{if(navigator.share){try{await navigator.share({title:"DOOMSDAY — THE COUNTDOWN",text:"The final countdown is on.",url:location.href});}catch(e){}}else{await copyLink();}});
+updateCountdown();timerId=setInterval(updateCountdown,1000);
+async function copyPageLink(){
+ try{await navigator.clipboard.writeText(location.href);byId("message").textContent="LINK COPIED. PASS THE COUNTDOWN ON.";}
+ catch{byId("message").textContent="USE YOUR BROWSER MENU TO COPY THIS PAGE LINK.";}
+}
+byId("copy").addEventListener("click",copyPageLink);
+byId("share").addEventListener("click",async()=>{
+ if(navigator.share){try{await navigator.share({title:"DOOMSDAY — THE COUNTDOWN",text:"One moment. Everything changes.",url:location.href});}catch(error){if(error.name!=="AbortError")copyPageLink();}}
+ else copyPageLink();
+});
 </script>
 </body>
 </html>
