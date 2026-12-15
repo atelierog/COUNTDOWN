@@ -17,9 +17,9 @@ button{font:inherit}
 .stage{position:relative;isolation:isolate;min-height:100svh;min-height:100dvh;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:28px 18px max(25px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 24%,#c2b78b30 0%,#758b5b20 21%,transparent 48%),radial-gradient(ellipse at 50% 66%,#0c4b2c7a 0%,transparent 52%),linear-gradient(180deg,#101915 0%,#09110c 42%,#030605 100%)}
 .stage:before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(132deg,transparent 0 82px,#d5d3b20a 83px 85px),radial-gradient(ellipse at 50% 40%,transparent 0 31%,#02040399 73%,#020403 100%)}
 .stage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#02040300 35%,#02040320 54%,#020403d9 100%)}
-.window{position:absolute;z-index:-1;top:-5vh;left:50%;transform:translateX(-50%);width:min(112vw,760px);height:min(82vh,900px);opacity:.82;filter:drop-shadow(0 0 26px #b7c68a22)}
-.window svg{width:100%;height:100%}
-.content{width:min(680px,100%);margin:auto;text-align:center;padding-top:clamp(260px,39vh,480px);position:relative}
+.window{position:absolute;z-index:-1;top:0;left:50%;transform:translateX(-50%);width:min(112vw,760px);height:min(70vh,820px);opacity:1;filter:drop-shadow(0 0 28px #b7c68a30);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+.window img{display:block;width:100%;height:100%;object-fit:contain;object-position:top center}
+.content{width:min(680px,100%);margin:auto;text-align:center;padding-top:clamp(350px,53vh,520px);position:relative}
 .kicker{font-size:10px;font-weight:800;letter-spacing:.42em;text-transform:uppercase;color:#d0cba9;text-shadow:0 2px 12px #000;margin:0 0 14px}
 h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(45px,12vw,104px);font-weight:500;line-height:.88;letter-spacing:.055em;margin:0;color:#dfe5d2;background:linear-gradient(180deg,#f0f0df 4%,#c4d0b2 40%,#78936e 72%,#e2dfc8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 2px #000) drop-shadow(0 0 18px #9cbf7938)}
 .subtitle{margin:15px 0 0;font-size:clamp(9px,2.2vw,12px);letter-spacing:.3em;font-weight:800;color:#b4c99e}
@@ -41,30 +41,15 @@ button.secondary{background:#0a100dcc;color:#e2e5d6;border-color:#a8b99a77}
 button:active{transform:scale(.97)}
 button:focus-visible{outline:2px solid #f0e7b5;outline-offset:4px}
 .signature{margin:19px 0 0;color:#a5a895;font-size:9px;letter-spacing:.23em;text-transform:uppercase}
-@media(min-width:760px){.stage{align-items:center}.content{padding-top:clamp(280px,43vh,470px)}}
-@media(max-width:390px){.stage{padding-left:12px;padding-right:12px}.content{padding-top:clamp(245px,38vh,380px)}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.11em}.date{letter-spacing:.1em}.window{width:118vw}}
-@media(max-height:720px){.stage{align-items:flex-end}.content{padding-top:220px}.window{height:78vh}.rule{margin:17px auto}.date{margin-top:17px}.signature{margin-top:14px}}
+@media(min-width:760px){.stage{align-items:center}.content{padding-top:clamp(360px,48vh,510px)}}
+@media(max-width:390px){.stage{padding-left:12px;padding-right:12px}.content{padding-top:clamp(340px,52vh,430px)}.timer{gap:5px}.unit{padding-left:1px;padding-right:1px}.label{letter-spacing:.11em}.date{letter-spacing:.1em}.window{width:112vw;height:66vh}}
+@media(max-height:720px){.stage{align-items:flex-end}.content{padding-top:220px}.window{height:70vh}.rule{margin:17px auto}.date{margin-top:17px}.signature{margin-top:14px}}
 @media(prefers-reduced-motion:no-preference){.window{animation:glassGlow 9s ease-in-out infinite alternate}@keyframes glassGlow{from{filter:drop-shadow(0 0 14px #8fa66c15)}to{filter:drop-shadow(0 0 34px #a7c77b55)}}}
 </style>
 </head>
 <body>
 <main class="stage">
-<div class="window" aria-hidden="true">
-<svg viewBox="0 0 700 900" fill="none" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<radialGradient id="light" cx="50%" cy="35%" r="68%"><stop stop-color="#e8d9a8" stop-opacity=".68"/><stop offset=".48" stop-color="#738d60" stop-opacity=".2"/><stop offset="1" stop-color="#101914" stop-opacity="0"/></radialGradient>
-<linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2d0ac" stop-opacity=".58"/><stop offset=".5" stop-color="#8d9b7a" stop-opacity=".2"/><stop offset="1" stop-color="#18251d" stop-opacity=".6"/></linearGradient>
-</defs>
-<path d="M38 890V340C38 145 172 28 350 28S662 145 662 340V890H38Z" fill="url(#light)" stroke="url(#frame)" stroke-width="14"/>
-<path d="M76 890V350C76 177 190 67 350 67S624 177 624 350V890" stroke="#c5c8a3" stroke-opacity=".32" stroke-width="5"/>
-<path d="M112 890V357C112 210 214 105 350 105S588 210 588 357V890" stroke="#c5c8a3" stroke-opacity=".22" stroke-width="3"/>
-<path d="M350 67V890M76 350H624M112 535H588M38 710H662" stroke="#d2d0ad" stroke-opacity=".23" stroke-width="3"/>
-<path d="M112 357L350 105L588 357L350 535L112 357ZM76 535L350 350L624 535M112 710L350 535L588 710" stroke="#d2d0ad" stroke-opacity=".2" stroke-width="2"/>
-<path d="M155 230Q350 -3 545 230M102 430Q350 625 598 430M102 620Q350 800 598 620" stroke="#ded7b3" stroke-opacity=".19" stroke-width="3"/>
-<path d="M350 150C276 214 255 280 350 335C445 280 424 214 350 150Z" fill="#e5d9a7" fill-opacity=".15" stroke="#e5d9a7" stroke-opacity=".24" stroke-width="2"/>
-<path d="M190 265Q250 205 310 265Q250 325 190 265ZM390 265Q450 205 510 265Q450 325 390 265ZM160 590Q225 530 290 590Q225 650 160 590ZM410 590Q475 530 540 590Q475 650 410 590" stroke="#e2d8b4" stroke-opacity=".18" stroke-width="2"/>
-</svg>
-</div>
+<div class="window" aria-hidden="true"><img src="assets/doomsday-poster.jpg" alt=""></div>
 <section class="content" aria-label="Doomsday countdown">
 <p class="kicker">A MOMENT IN THE MAKING</p>
 <h1>DOOMSDAY</h1>
